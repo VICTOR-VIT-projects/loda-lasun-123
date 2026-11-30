@@ -1,0 +1,600 @@
+[
+ {
+  "label": "Cardboard Box",
+  "cat": "decor",
+  "source": "owlv2",
+  "ade": null,
+  "position": [
+   -35.56,
+   -1.38
+  ],
+  "bbox": [
+   -35.87,
+   -1.45,
+   -35.33,
+   -1.34
+  ],
+  "y": [
+   2.31,
+   2.89
+  ],
+  "support": 7,
+  "score": 0.42,
+  "id": "cardboard-box-1"
+ },
+ {
+  "label": "Ladder",
+  "cat": "decor",
+  "source": "owlv2",
+  "ade": null,
+  "position": [
+   -30.34,
+   -1.91
+  ],
+  "bbox": [
+   -30.85,
+   -2.14,
+   -30.15,
+   -1.83
+  ],
+  "y": [
+   2.8,
+   5.84
+  ],
+  "support": 5,
+  "score": 0.42,
+  "id": "ladder-1"
+ },
+ {
+  "label": "Pallet Rack",
+  "cat": "decor",
+  "source": "owlv2",
+  "ade": null,
+  "position": [
+   -10.63,
+   5.41
+  ],
+  "bbox": [
+   -12.02,
+   5.0,
+   -9.71,
+   6.57
+  ],
+  "y": [
+   0.89,
+   6.7
+  ],
+  "support": 14,
+  "score": 0.42,
+  "id": "pallet-rack-1"
+ },
+ {
+  "label": "Pallet Rack",
+  "cat": "decor",
+  "source": "owlv2",
+  "ade": null,
+  "position": [
+   -29.13,
+   6.64
+  ],
+  "bbox": [
+   -29.46,
+   6.55,
+   -28.33,
+   7.19
+  ],
+  "y": [
+   2.21,
+   5.5
+  ],
+  "support": 7,
+  "score": 0.43,
+  "id": "pallet-rack-2"
+ },
+ {
+  "label": "Pallet Rack",
+  "cat": "decor",
+  "source": "owlv2",
+  "ade": null,
+  "position": [
+   -30.27,
+   -1.98
+  ],
+  "bbox": [
+   -31.05,
+   -3.42,
+   -29.53,
+   -1.83
+  ],
+  "y": [
+   2.73,
+   6.31
+  ],
+  "support": 4,
+  "score": 0.41,
+  "id": "pallet-rack-3"
+ },
+ {
+  "label": "Sack",
+  "cat": "decor",
+  "source": "owlv2",
+  "ade": null,
+  "position": [
+   -10.17,
+   5.14
+  ],
+  "bbox": [
+   -10.89,
+   4.96,
+   -9.68,
+   5.74
+  ],
+  "y": [
+   4.81,
+   6.94
+  ],
+  "support": 23,
+  "score": 0.43,
+  "id": "sack-1"
+ },
+ {
+  "label": "Sack",
+  "cat": "decor",
+  "source": "owlv2",
+  "ade": null,
+  "position": [
+   -31.58,
+   -1.83
+  ],
+  "bbox": [
+   -31.91,
+   -1.89,
+   -31.33,
+   -1.82
+  ],
+  "y": [
+   3.97,
+   4.29
+  ],
+  "support": 4,
+  "score": 0.46,
+  "id": "sack-2"
+ },
+ {
+  "label": "Shelf",
+  "cat": "storage",
+  "source": "m2f-ade",
+  "ade": "shelf",
+  "position": [
+   -20.54,
+   6.44
+  ],
+  "bbox": [
+   -21.89,
+   5.73,
+   -19.11,
+   8.24
+  ],
+  "y": [
+   0.0,
+   8.58
+  ],
+  "support": 17,
+  "score": 0.69,
+  "id": "shelf-1"
+ },
+ {
+  "label": "Shelf",
+  "cat": "storage",
+  "source": "m2f-ade",
+  "ade": "shelf",
+  "position": [
+   -9.5,
+   -4.64
+  ],
+  "bbox": [
+   -11.2,
+   -5.75,
+   -8.53,
+   -3.25
+  ],
+  "y": [
+   3.98,
+   8.35
+  ],
+  "support": 8,
+  "score": 0.7,
+  "id": "shelf-10"
+ },
+ {
+  "label": "Shelf",
+  "cat": "storage",
+  "source": "m2f-ade",
+  "ade": "shelf",
+  "position": [
+   -23.29,
+   6.17
+  ],
+  "bbox": [
+   -24.85,
+   5.96,
+   -22.02,
+   6.67
+  ],
+  "y": [
+   0.0,
+   4.99
+  ],
+  "support": 8,
+  "score": 0.57,
+  "id": "shelf-11"
+ },
+ {
+  "label": "Shelf",
+  "cat": "storage",
+  "source": "m2f-ade",
+  "ade": "shelf",
+  "position": [
+   -22.12,
+   6.07
+  ],
+  "bbox": [
+   -23.26,
+   5.88,
+   -20.99,
+   6.22
+  ],
+  "y": [
+   0.0,
+   4.78
+  ],
+  "support": 8,
+  "score": 0.53,
+  "id": "shelf-12"
+ },
+ {
+  "label": "Shelf",
+  "cat": "storage",
+  "source": "m2f-ade",
+  "ade": "shelf",
+  "position": [
+   -34.87,
+   -3.05
+  ],
+  "bbox": [
+   -35.88,
+   -4.46,
+   -33.61,
+   -1.65
+  ],
+  "y": [
+   2.62,
+   8.47
+  ],
+  "support": 7,
+  "score": 0.51,
+  "id": "shelf-13"
+ },
+ {
+  "label": "Shelf",
+  "cat": "storage",
+  "source": "m2f-ade",
+  "ade": "shelf",
+  "position": [
+   -19.04,
+   5.83
+  ],
+  "bbox": [
+   -20.58,
+   5.53,
+   -17.59,
+   6.35
+  ],
+  "y": [
+   0.0,
+   4.97
+  ],
+  "support": 7,
+  "score": 0.59,
+  "id": "shelf-14"
+ },
+ {
+  "label": "Shelf",
+  "cat": "storage",
+  "source": "m2f-ade",
+  "ade": "shelf",
+  "position": [
+   -26.05,
+   6.26
+  ],
+  "bbox": [
+   -27.54,
+   6.11,
+   -24.41,
+   6.36
+  ],
+  "y": [
+   0.0,
+   0.32
+  ],
+  "support": 7,
+  "score": 0.55,
+  "id": "shelf-15"
+ },
+ {
+  "label": "Shelf",
+  "cat": "storage",
+  "source": "m2f-ade",
+  "ade": "shelf",
+  "position": [
+   -32.99,
+   8.11
+  ],
+  "bbox": [
+   -34.44,
+   6.93,
+   -31.85,
+   9.68
+  ],
+  "y": [
+   4.75,
+   8.73
+  ],
+  "support": 6,
+  "score": 0.55,
+  "id": "shelf-16"
+ },
+ {
+  "label": "Shelf",
+  "cat": "storage",
+  "source": "m2f-ade",
+  "ade": "shelf",
+  "position": [
+   -31.47,
+   7.62
+  ],
+  "bbox": [
+   -32.96,
+   6.77,
+   -29.54,
+   9.55
+  ],
+  "y": [
+   4.72,
+   8.69
+  ],
+  "support": 5,
+  "score": 0.7,
+  "id": "shelf-17"
+ },
+ {
+  "label": "Shelf",
+  "cat": "storage",
+  "source": "m2f-ade",
+  "ade": "shelf",
+  "position": [
+   -32.9,
+   -3.46
+  ],
+  "bbox": [
+   -34.65,
+   -4.93,
+   -31.79,
+   -1.8
+  ],
+  "y": [
+   3.9,
+   8.48
+  ],
+  "support": 4,
+  "score": 0.68,
+  "id": "shelf-18"
+ },
+ {
+  "label": "Shelf",
+  "cat": "storage",
+  "source": "m2f-ade",
+  "ade": "shelf",
+  "position": [
+   -26.39,
+   -2.38
+  ],
+  "bbox": [
+   -27.95,
+   -2.91,
+   -25.14,
+   -2.06
+  ],
+  "y": [
+   3.96,
+   9.78
+  ],
+  "support": 4,
+  "score": 0.65,
+  "id": "shelf-19"
+ },
+ {
+  "label": "Shelf",
+  "cat": "storage",
+  "source": "m2f-ade",
+  "ade": "shelf",
+  "position": [
+   -10.35,
+   6.15
+  ],
+  "bbox": [
+   -12.32,
+   5.11,
+   -8.75,
+   7.67
+  ],
+  "y": [
+   3.93,
+   8.41
+  ],
+  "support": 17,
+  "score": 0.76,
+  "id": "shelf-2"
+ },
+ {
+  "label": "Shelf",
+  "cat": "storage",
+  "source": "m2f-ade",
+  "ade": "shelf",
+  "position": [
+   -22.14,
+   -2.97
+  ],
+  "bbox": [
+   -23.07,
+   -4.91,
+   -20.35,
+   -2.18
+  ],
+  "y": [
+   3.01,
+   8.39
+  ],
+  "support": 16,
+  "score": 0.7,
+  "id": "shelf-3"
+ },
+ {
+  "label": "Shelf",
+  "cat": "storage",
+  "source": "m2f-ade",
+  "ade": "shelf",
+  "position": [
+   -29.08,
+   7.0
+  ],
+  "bbox": [
+   -30.66,
+   6.56,
+   -27.69,
+   9.12
+  ],
+  "y": [
+   4.02,
+   8.66
+  ],
+  "support": 12,
+  "score": 0.56,
+  "id": "shelf-4"
+ },
+ {
+  "label": "Shelf",
+  "cat": "storage",
+  "source": "m2f-ade",
+  "ade": "shelf",
+  "position": [
+   -16.62,
+   5.97
+  ],
+  "bbox": [
+   -18.27,
+   5.48,
+   -15.5,
+   8.08
+  ],
+  "y": [
+   0.0,
+   8.47
+  ],
+  "support": 10,
+  "score": 0.69,
+  "id": "shelf-5"
+ },
+ {
+  "label": "Shelf",
+  "cat": "storage",
+  "source": "m2f-ade",
+  "ade": "shelf",
+  "position": [
+   -30.33,
+   -2.43
+  ],
+  "bbox": [
+   -31.94,
+   -4.37,
+   -28.64,
+   -1.88
+  ],
+  "y": [
+   3.62,
+   8.55
+  ],
+  "support": 10,
+  "score": 0.58,
+  "id": "shelf-6"
+ },
+ {
+  "label": "Shelf",
+  "cat": "storage",
+  "source": "m2f-ade",
+  "ade": "shelf",
+  "position": [
+   -7.4,
+   -3.77
+  ],
+  "bbox": [
+   -9.01,
+   -5.43,
+   -5.86,
+   -3.41
+  ],
+  "y": [
+   3.88,
+   6.02
+  ],
+  "support": 9,
+  "score": 0.7,
+  "id": "shelf-7"
+ },
+ {
+  "label": "Shelf",
+  "cat": "storage",
+  "source": "m2f-ade",
+  "ade": "shelf",
+  "position": [
+   -17.09,
+   -2.77
+  ],
+  "bbox": [
+   -18.77,
+   -4.31,
+   -15.75,
+   -2.52
+  ],
+  "y": [
+   0.0,
+   8.71
+  ],
+  "support": 9,
+  "score": 0.63,
+  "id": "shelf-8"
+ },
+ {
+  "label": "Shelf",
+  "cat": "storage",
+  "source": "m2f-ade",
+  "ade": "shelf",
+  "position": [
+   -13.0,
+   -4.3
+  ],
+  "bbox": [
+   -14.38,
+   -5.69,
+   -11.9,
+   -3.01
+  ],
+  "y": [
+   3.87,
+   8.27
+  ],
+  "support": 8,
+  "score": 0.8,
+  "id": "shelf-9"
+ }
+]

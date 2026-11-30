@@ -1,0 +1,214 @@
+{
+ "unlabelled": 255,
+ "classes": [
+  {
+   "id": 0,
+   "name": "wall",
+   "color": [
+    138,
+    150,
+    178
+   ],
+   "kind": "structure",
+   "verts": 19195
+  },
+  {
+   "id": 3,
+   "name": "floor",
+   "color": [
+    214,
+    160,
+    96
+   ],
+   "kind": "structure",
+   "verts": 7932
+  },
+  {
+   "id": 5,
+   "name": "ceiling",
+   "color": [
+    88,
+    98,
+    146
+   ],
+   "kind": "structure",
+   "verts": 99087
+  },
+  {
+   "id": 8,
+   "name": "windowpane",
+   "color": [
+    70,
+    200,
+    230
+   ],
+   "kind": "structure",
+   "verts": 37386
+  },
+  {
+   "id": 10,
+   "name": "cabinet",
+   "color": [
+    64,
+    197,
+    147
+   ],
+   "kind": "object",
+   "verts": 3075
+  },
+  {
+   "id": 12,
+   "name": "person",
+   "color": [
+    204,
+    178,
+    219
+   ],
+   "kind": "other",
+   "verts": 27479
+  },
+  {
+   "id": 14,
+   "name": "door",
+   "color": [
+    255,
+    140,
+    40
+   ],
+   "kind": "structure",
+   "verts": 103
+  },
+  {
+   "id": 15,
+   "name": "table",
+   "color": [
+    95,
+    121,
+    195
+   ],
+   "kind": "object",
+   "verts": 1635
+  },
+  {
+   "id": 19,
+   "name": "chair",
+   "color": [
+    64,
+    79,
+    93
+   ],
+   "kind": "object",
+   "verts": 2600
+  },
+  {
+   "id": 23,
+   "name": "sofa",
+   "color": [
+    179,
+    127,
+    107
+   ],
+   "kind": "object",
+   "verts": 2
+  },
+  {
+   "id": 33,
+   "name": "desk",
+   "color": [
+    114,
+    226,
+    177
+   ],
+   "kind": "object",
+   "verts": 4578
+  },
+  {
+   "id": 40,
+   "name": "base",
+   "color": [
+    109,
+    136,
+    165
+   ],
+   "kind": "other",
+   "verts": 333
+  },
+  {
+   "id": 42,
+   "name": "column",
+   "color": [
+    64,
+    136,
+    135
+   ],
+   "kind": "structure",
+   "verts": 10797
+  },
+  {
+   "id": 43,
+   "name": "signboard",
+   "color": [
+    66,
+    180,
+    145
+   ],
+   "kind": "other",
+   "verts": 50
+  },
+  {
+   "id": 45,
+   "name": "counter",
+   "color": [
+    111,
+    181,
+    200
+   ],
+   "kind": "object",
+   "verts": 62
+  },
+  {
+   "id": 75,
+   "name": "swivel chair",
+   "color": [
+    220,
+    93,
+    135
+   ],
+   "kind": "other",
+   "verts": 522
+  },
+  {
+   "id": 88,
+   "name": "booth",
+   "color": [
+    217,
+    204,
+    230
+   ],
+   "kind": "other",
+   "verts": 35
+  },
+  {
+   "id": 110,
+   "name": "stool",
+   "color": [
+    144,
+    171,
+    196
+   ],
+   "kind": "object",
+   "verts": 2
+  },
+  {
+   "id": 143,
+   "name": "monitor",
+   "color": [
+    153,
+    163,
+    165
+   ],
+   "kind": "object",
+   "verts": 3063
+  }
+ ]
+}

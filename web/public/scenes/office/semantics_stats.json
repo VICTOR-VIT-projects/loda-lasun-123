@@ -1,0 +1,17 @@
+{
+ "seen2": 0.9193682746064599,
+ "ade_instances": 47,
+ "owl_instances": 7,
+ "by_label": {
+  "Cabinet": 6,
+  "Chair": 12,
+  "Counter": 1,
+  "Desk": 8,
+  "Door": 2,
+  "Light": 6,
+  "Monitor": 8,
+  "Pillar": 3,
+  "Seat": 1,
+  "Table": 7
+ }
+}

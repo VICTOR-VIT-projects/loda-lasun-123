@@ -1,0 +1,82 @@
+{
+ "unlabelled": 255,
+ "classes": [
+  {
+   "id": 0,
+   "name": "wall",
+   "color": [
+    138,
+    150,
+    178
+   ],
+   "kind": "structure",
+   "verts": 16
+  },
+  {
+   "id": 5,
+   "name": "ceiling",
+   "color": [
+    88,
+    98,
+    146
+   ],
+   "kind": "structure",
+   "verts": 319
+  },
+  {
+   "id": 12,
+   "name": "person",
+   "color": [
+    204,
+    178,
+    219
+   ],
+   "kind": "other",
+   "verts": 2
+  },
+  {
+   "id": 24,
+   "name": "shelf",
+   "color": [
+    76,
+    72,
+    153
+   ],
+   "kind": "object",
+   "verts": 47027
+  },
+  {
+   "id": 41,
+   "name": "box",
+   "color": [
+    225,
+    147,
+    209
+   ],
+   "kind": "other",
+   "verts": 4410
+  },
+  {
+   "id": 92,
+   "name": "apparel",
+   "color": [
+    193,
+    164,
+    153
+   ],
+   "kind": "other",
+   "verts": 1
+  },
+  {
+   "id": 115,
+   "name": "bag",
+   "color": [
+    233,
+    162,
+    133
+   ],
+   "kind": "other",
+   "verts": 27897
+  }
+ ]
+}

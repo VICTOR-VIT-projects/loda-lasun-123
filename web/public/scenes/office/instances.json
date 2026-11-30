@@ -1,0 +1,1244 @@
+[
+ {
+  "label": "Cabinet",
+  "cat": "storage",
+  "source": "m2f-ade",
+  "ade": "cabinet",
+  "position": [
+   -4.96,
+   -1.67
+  ],
+  "bbox": [
+   -5.12,
+   -2.08,
+   -4.84,
+   -1.31
+  ],
+  "y": [
+   0.17,
+   1.02
+  ],
+  "support": 11,
+  "score": 0.75,
+  "id": "cabinet-1"
+ },
+ {
+  "label": "Cabinet",
+  "cat": "storage",
+  "source": "m2f-ade",
+  "ade": "cabinet",
+  "position": [
+   16.81,
+   0.04
+  ],
+  "bbox": [
+   15.6,
+   -0.25,
+   16.88,
+   0.14
+  ],
+  "y": [
+   0.15,
+   0.92
+  ],
+  "support": 10,
+  "score": 0.85,
+  "id": "cabinet-2"
+ },
+ {
+  "label": "Cabinet",
+  "cat": "storage",
+  "source": "m2f-ade",
+  "ade": "cabinet",
+  "position": [
+   -5.98,
+   -3.79
+  ],
+  "bbox": [
+   -6.86,
+   -3.99,
+   -5.59,
+   -3.63
+  ],
+  "y": [
+   0.2,
+   1.05
+  ],
+  "support": 10,
+  "score": 0.65,
+  "id": "cabinet-3"
+ },
+ {
+  "label": "Cabinet",
+  "cat": "storage",
+  "source": "m2f-ade",
+  "ade": "cabinet",
+  "position": [
+   -0.86,
+   3.47
+  ],
+  "bbox": [
+   -1.38,
+   3.32,
+   -0.34,
+   3.89
+  ],
+  "y": [
+   -0.07,
+   0.46
+  ],
+  "support": 7,
+  "score": 0.62,
+  "id": "cabinet-4"
+ },
+ {
+  "label": "Cabinet",
+  "cat": "storage",
+  "source": "m2f-ade",
+  "ade": "cabinet",
+  "position": [
+   -5.2,
+   1.64
+  ],
+  "bbox": [
+   -5.26,
+   1.3,
+   -5.14,
+   1.86
+  ],
+  "y": [
+   0.12,
+   1.03
+  ],
+  "support": 5,
+  "score": 0.59,
+  "id": "cabinet-5"
+ },
+ {
+  "label": "Cabinet",
+  "cat": "storage",
+  "source": "m2f-ade",
+  "ade": "cabinet",
+  "position": [
+   5.44,
+   2.12
+  ],
+  "bbox": [
+   4.33,
+   1.8,
+   5.73,
+   2.8
+  ],
+  "y": [
+   -0.28,
+   0.35
+  ],
+  "support": 4,
+  "score": 0.55,
+  "id": "cabinet-6"
+ },
+ {
+  "label": "Chair",
+  "cat": "seating",
+  "source": "m2f-ade",
+  "ade": "chair",
+  "position": [
+   -0.11,
+   -1.65
+  ],
+  "bbox": [
+   -0.18,
+   -1.89,
+   0.1,
+   -1.44
+  ],
+  "y": [
+   0.09,
+   0.6
+  ],
+  "support": 13,
+  "score": 0.6,
+  "id": "chair-1"
+ },
+ {
+  "label": "Chair",
+  "cat": "seating",
+  "source": "m2f-ade",
+  "ade": "chair",
+  "position": [
+   5.75,
+   2.8
+  ],
+  "bbox": [
+   5.66,
+   2.67,
+   5.85,
+   3.01
+  ],
+  "y": [
+   0.11,
+   0.61
+  ],
+  "support": 4,
+  "score": 0.5,
+  "id": "chair-10"
+ },
+ {
+  "label": "Chair",
+  "cat": "seating",
+  "source": "m2f-ade",
+  "ade": "chair",
+  "position": [
+   -1.35,
+   1.49
+  ],
+  "bbox": [
+   -1.5,
+   1.39,
+   -1.28,
+   1.63
+  ],
+  "y": [
+   0.62,
+   0.9
+  ],
+  "support": 4,
+  "score": 0.52,
+  "id": "chair-11"
+ },
+ {
+  "label": "Chair",
+  "cat": "seating",
+  "source": "m2f-ade",
+  "ade": "chair",
+  "position": [
+   0.1,
+   4.46
+  ],
+  "bbox": [
+   -0.45,
+   4.33,
+   0.22,
+   4.69
+  ],
+  "y": [
+   0.34,
+   0.61
+  ],
+  "support": 4,
+  "score": 0.6,
+  "id": "chair-12"
+ },
+ {
+  "label": "Chair",
+  "cat": "seating",
+  "source": "m2f-ade",
+  "ade": "chair",
+  "position": [
+   15.76,
+   2.63
+  ],
+  "bbox": [
+   15.69,
+   1.84,
+   15.82,
+   3.54
+  ],
+  "y": [
+   0.62,
+   0.91
+  ],
+  "support": 12,
+  "score": 0.65,
+  "id": "chair-2"
+ },
+ {
+  "label": "Chair",
+  "cat": "seating",
+  "source": "m2f-ade",
+  "ade": "chair",
+  "position": [
+   5.71,
+   -1.4
+  ],
+  "bbox": [
+   5.61,
+   -1.65,
+   5.81,
+   -1.22
+  ],
+  "y": [
+   0.2,
+   0.6
+  ],
+  "support": 9,
+  "score": 0.64,
+  "id": "chair-3"
+ },
+ {
+  "label": "Chair",
+  "cat": "seating",
+  "source": "m2f-ade",
+  "ade": "chair",
+  "position": [
+   5.81,
+   -3.23
+  ],
+  "bbox": [
+   5.7,
+   -3.53,
+   5.85,
+   -3.06
+  ],
+  "y": [
+   0.07,
+   0.55
+  ],
+  "support": 8,
+  "score": 0.69,
+  "id": "chair-4"
+ },
+ {
+  "label": "Chair",
+  "cat": "seating",
+  "source": "m2f-ade",
+  "ade": "chair",
+  "position": [
+   -2.7,
+   1.89
+  ],
+  "bbox": [
+   -2.74,
+   1.77,
+   -2.65,
+   2.14
+  ],
+  "y": [
+   0.61,
+   0.82
+  ],
+  "support": 7,
+  "score": 0.64,
+  "id": "chair-5"
+ },
+ {
+  "label": "Chair",
+  "cat": "seating",
+  "source": "m2f-ade",
+  "ade": "chair",
+  "position": [
+   11.3,
+   -2.83
+  ],
+  "bbox": [
+   11.19,
+   -3.02,
+   11.41,
+   -2.7
+  ],
+  "y": [
+   0.16,
+   0.61
+  ],
+  "support": 7,
+  "score": 0.69,
+  "id": "chair-6"
+ },
+ {
+  "label": "Chair",
+  "cat": "seating",
+  "source": "m2f-ade",
+  "ade": "chair",
+  "position": [
+   0.2,
+   -3.5
+  ],
+  "bbox": [
+   0.06,
+   -3.74,
+   0.32,
+   -3.39
+  ],
+  "y": [
+   0.4,
+   0.66
+  ],
+  "support": 6,
+  "score": 0.62,
+  "id": "chair-7"
+ },
+ {
+  "label": "Chair",
+  "cat": "seating",
+  "source": "m2f-ade",
+  "ade": "chair",
+  "position": [
+   11.31,
+   -1.2
+  ],
+  "bbox": [
+   11.2,
+   -1.45,
+   11.38,
+   -0.98
+  ],
+  "y": [
+   0.32,
+   0.66
+  ],
+  "support": 5,
+  "score": 0.64,
+  "id": "chair-8"
+ },
+ {
+  "label": "Chair",
+  "cat": "seating",
+  "source": "m2f-ade",
+  "ade": "chair",
+  "position": [
+   14.3,
+   2.59
+  ],
+  "bbox": [
+   14.14,
+   2.44,
+   14.37,
+   2.95
+  ],
+  "y": [
+   0.68,
+   0.77
+  ],
+  "support": 4,
+  "score": 0.75,
+  "id": "chair-9"
+ },
+ {
+  "label": "Counter",
+  "cat": "dining",
+  "source": "m2f-ade",
+  "ade": "counter",
+  "position": [
+   10.62,
+   -0.21
+  ],
+  "bbox": [
+   9.81,
+   -1.19,
+   11.17,
+   0.06
+  ],
+  "y": [
+   0.57,
+   0.85
+  ],
+  "support": 4,
+  "score": 0.68,
+  "id": "counter-1"
+ },
+ {
+  "label": "Desk",
+  "cat": "dining",
+  "source": "m2f-ade",
+  "ade": "desk",
+  "position": [
+   16.71,
+   2.1
+  ],
+  "bbox": [
+   16.29,
+   1.77,
+   16.88,
+   2.62
+  ],
+  "y": [
+   0.18,
+   0.57
+  ],
+  "support": 12,
+  "score": 0.68,
+  "id": "desk-1"
+ },
+ {
+  "label": "Desk",
+  "cat": "dining",
+  "source": "m2f-ade",
+  "ade": "desk",
+  "position": [
+   11.31,
+   2.21
+  ],
+  "bbox": [
+   10.75,
+   1.81,
+   11.85,
+   2.72
+  ],
+  "y": [
+   -0.17,
+   0.48
+  ],
+  "support": 12,
+  "score": 0.62,
+  "id": "desk-2"
+ },
+ {
+  "label": "Desk",
+  "cat": "dining",
+  "source": "m2f-ade",
+  "ade": "desk",
+  "position": [
+   11.18,
+   3.82
+  ],
+  "bbox": [
+   10.84,
+   3.67,
+   11.31,
+   4.27
+  ],
+  "y": [
+   -0.18,
+   0.54
+  ],
+  "support": 8,
+  "score": 0.68,
+  "id": "desk-3"
+ },
+ {
+  "label": "Desk",
+  "cat": "dining",
+  "source": "m2f-ade",
+  "ade": "desk",
+  "position": [
+   -0.51,
+   -1.23
+  ],
+  "bbox": [
+   -0.97,
+   -1.49,
+   -0.26,
+   -0.93
+  ],
+  "y": [
+   0.21,
+   0.45
+  ],
+  "support": 7,
+  "score": 0.57,
+  "id": "desk-4"
+ },
+ {
+  "label": "Desk",
+  "cat": "dining",
+  "source": "m2f-ade",
+  "ade": "desk",
+  "position": [
+   -0.28,
+   -2.38
+  ],
+  "bbox": [
+   -0.75,
+   -2.78,
+   0.09,
+   -2.19
+  ],
+  "y": [
+   -0.09,
+   0.44
+  ],
+  "support": 6,
+  "score": 0.58,
+  "id": "desk-5"
+ },
+ {
+  "label": "Desk",
+  "cat": "dining",
+  "source": "m2f-ade",
+  "ade": "desk",
+  "position": [
+   5.4,
+   2.14
+  ],
+  "bbox": [
+   4.74,
+   1.73,
+   5.72,
+   2.68
+  ],
+  "y": [
+   -0.28,
+   0.35
+  ],
+  "support": 6,
+  "score": 0.6,
+  "id": "desk-6"
+ },
+ {
+  "label": "Desk",
+  "cat": "dining",
+  "source": "m2f-ade",
+  "ade": "desk",
+  "position": [
+   5.41,
+   3.65
+  ],
+  "bbox": [
+   5.19,
+   3.38,
+   5.63,
+   3.78
+  ],
+  "y": [
+   -0.28,
+   0.37
+  ],
+  "support": 5,
+  "score": 0.58,
+  "id": "desk-7"
+ },
+ {
+  "label": "Desk",
+  "cat": "dining",
+  "source": "m2f-ade",
+  "ade": "desk",
+  "position": [
+   5.26,
+   -2.66
+  ],
+  "bbox": [
+   4.77,
+   -3.14,
+   5.57,
+   -2.18
+  ],
+  "y": [
+   0.3,
+   0.35
+  ],
+  "support": 4,
+  "score": 0.54,
+  "id": "desk-8"
+ },
+ {
+  "label": "Door",
+  "cat": "access",
+  "source": "m2f-ade",
+  "ade": "door",
+  "position": [
+   -6.79,
+   -5.05
+  ],
+  "bbox": [
+   -7.5,
+   -5.7,
+   -5.92,
+   -4.15
+  ],
+  "y": [
+   0.86,
+   1.83
+  ],
+  "support": 24,
+  "score": 0.58,
+  "id": "door-1"
+ },
+ {
+  "label": "Door",
+  "cat": "access",
+  "source": "m2f-ade",
+  "ade": "door",
+  "position": [
+   -1.07,
+   -3.71
+  ],
+  "bbox": [
+   -1.53,
+   -4.1,
+   -0.76,
+   -3.32
+  ],
+  "y": [
+   0.8,
+   1.21
+  ],
+  "support": 4,
+  "score": 0.6,
+  "id": "door-2"
+ },
+ {
+  "label": "Light",
+  "cat": "decor",
+  "source": "owlv2",
+  "ade": null,
+  "position": [
+   14.59,
+   -1.61
+  ],
+  "bbox": [
+   14.19,
+   -1.83,
+   15.22,
+   -1.47
+  ],
+  "y": [
+   2.54,
+   2.72
+  ],
+  "support": 16,
+  "score": 0.43,
+  "id": "light-1"
+ },
+ {
+  "label": "Light",
+  "cat": "decor",
+  "source": "owlv2",
+  "ade": null,
+  "position": [
+   15.15,
+   3.0
+  ],
+  "bbox": [
+   14.98,
+   2.86,
+   15.6,
+   3.12
+  ],
+  "y": [
+   2.57,
+   2.64
+  ],
+  "support": 14,
+  "score": 0.42,
+  "id": "light-2"
+ },
+ {
+  "label": "Light",
+  "cat": "decor",
+  "source": "owlv2",
+  "ade": null,
+  "position": [
+   -4.21,
+   2.32
+  ],
+  "bbox": [
+   -4.36,
+   2.2,
+   -4.11,
+   2.5
+  ],
+  "y": [
+   2.72,
+   2.91
+  ],
+  "support": 12,
+  "score": 0.44,
+  "id": "light-3"
+ },
+ {
+  "label": "Light",
+  "cat": "decor",
+  "source": "owlv2",
+  "ade": null,
+  "position": [
+   14.99,
+   0.77
+  ],
+  "bbox": [
+   14.47,
+   0.69,
+   15.48,
+   0.85
+  ],
+  "y": [
+   2.56,
+   2.63
+  ],
+  "support": 12,
+  "score": 0.42,
+  "id": "light-4"
+ },
+ {
+  "label": "Light",
+  "cat": "decor",
+  "source": "m2f-ade",
+  "ade": "light",
+  "position": [
+   12.86,
+   -1.4
+  ],
+  "bbox": [
+   12.78,
+   -1.83,
+   12.92,
+   -0.78
+  ],
+  "y": [
+   2.62,
+   2.8
+  ],
+  "support": 5,
+  "score": 0.73,
+  "id": "light-5"
+ },
+ {
+  "label": "Light",
+  "cat": "decor",
+  "source": "m2f-ade",
+  "ade": "light",
+  "position": [
+   11.62,
+   -1.12
+  ],
+  "bbox": [
+   11.43,
+   -1.72,
+   11.73,
+   -0.58
+  ],
+  "y": [
+   2.62,
+   2.76
+  ],
+  "support": 4,
+  "score": 0.61,
+  "id": "light-6"
+ },
+ {
+  "label": "Monitor",
+  "cat": "display",
+  "source": "m2f-ade",
+  "ade": "monitor",
+  "position": [
+   11.38,
+   2.93
+  ],
+  "bbox": [
+   11.24,
+   2.72,
+   11.46,
+   3.21
+  ],
+  "y": [
+   0.08,
+   0.71
+  ],
+  "support": 12,
+  "score": 0.61,
+  "id": "monitor-1"
+ },
+ {
+  "label": "Monitor",
+  "cat": "display",
+  "source": "m2f-ade",
+  "ade": "monitor",
+  "position": [
+   4.39,
+   -2.91
+  ],
+  "bbox": [
+   4.1,
+   -3.79,
+   4.59,
+   -1.97
+  ],
+  "y": [
+   0.44,
+   2.73
+  ],
+  "support": 12,
+  "score": 0.54,
+  "id": "monitor-2"
+ },
+ {
+  "label": "Monitor",
+  "cat": "display",
+  "source": "m2f-ade",
+  "ade": "monitor",
+  "position": [
+   -1.27,
+   -1.73
+  ],
+  "bbox": [
+   -1.4,
+   -2.6,
+   -1.11,
+   -1.03
+  ],
+  "y": [
+   0.51,
+   2.78
+  ],
+  "support": 11,
+  "score": 0.64,
+  "id": "monitor-3"
+ },
+ {
+  "label": "Monitor",
+  "cat": "display",
+  "source": "m2f-ade",
+  "ade": "monitor",
+  "position": [
+   14.2,
+   -1.69
+  ],
+  "bbox": [
+   14.03,
+   -2.1,
+   14.53,
+   -1.24
+  ],
+  "y": [
+   2.56,
+   2.72
+  ],
+  "support": 11,
+  "score": 0.61,
+  "id": "monitor-4"
+ },
+ {
+  "label": "Monitor",
+  "cat": "display",
+  "source": "m2f-ade",
+  "ade": "monitor",
+  "position": [
+   -1.34,
+   1.54
+  ],
+  "bbox": [
+   -1.41,
+   1.4,
+   -1.25,
+   1.65
+  ],
+  "y": [
+   0.5,
+   0.88
+  ],
+  "support": 7,
+  "score": 0.65,
+  "id": "monitor-5"
+ },
+ {
+  "label": "Monitor",
+  "cat": "display",
+  "source": "m2f-ade",
+  "ade": "monitor",
+  "position": [
+   4.3,
+   -1.48
+  ],
+  "bbox": [
+   4.22,
+   -2.17,
+   4.39,
+   -0.97
+  ],
+  "y": [
+   0.46,
+   0.76
+  ],
+  "support": 5,
+  "score": 0.55,
+  "id": "monitor-6"
+ },
+ {
+  "label": "Monitor",
+  "cat": "display",
+  "source": "m2f-ade",
+  "ade": "monitor",
+  "position": [
+   5.79,
+   2.64
+  ],
+  "bbox": [
+   5.72,
+   1.77,
+   5.9,
+   3.12
+  ],
+  "y": [
+   -0.01,
+   2.86
+  ],
+  "support": 4,
+  "score": 0.54,
+  "id": "monitor-7"
+ },
+ {
+  "label": "Monitor",
+  "cat": "display",
+  "source": "m2f-ade",
+  "ade": "monitor",
+  "position": [
+   10.77,
+   -2.38
+  ],
+  "bbox": [
+   10.5,
+   -2.83,
+   10.89,
+   -2.1
+  ],
+  "y": [
+   2.59,
+   2.71
+  ],
+  "support": 4,
+  "score": 0.58,
+  "id": "monitor-8"
+ },
+ {
+  "label": "Pillar",
+  "cat": "decor",
+  "source": "owlv2",
+  "ade": null,
+  "position": [
+   0.32,
+   -4.81
+  ],
+  "bbox": [
+   -0.11,
+   -5.21,
+   0.53,
+   -4.69
+  ],
+  "y": [
+   0.66,
+   2.42
+  ],
+  "support": 28,
+  "score": 0.45,
+  "id": "pillar-1"
+ },
+ {
+  "label": "Pillar",
+  "cat": "decor",
+  "source": "owlv2",
+  "ade": null,
+  "position": [
+   9.54,
+   2.52
+  ],
+  "bbox": [
+   9.38,
+   2.18,
+   9.64,
+   2.91
+  ],
+  "y": [
+   0.94,
+   2.48
+  ],
+  "support": 17,
+  "score": 0.43,
+  "id": "pillar-2"
+ },
+ {
+  "label": "Pillar",
+  "cat": "decor",
+  "source": "owlv2",
+  "ade": null,
+  "position": [
+   -0.04,
+   1.95
+  ],
+  "bbox": [
+   -0.44,
+   1.65,
+   0.0,
+   2.41
+  ],
+  "y": [
+   0.29,
+   2.66
+  ],
+  "support": 10,
+  "score": 0.43,
+  "id": "pillar-3"
+ },
+ {
+  "label": "Seat",
+  "cat": "seating",
+  "source": "m2f-ade",
+  "ade": "seat",
+  "position": [
+   -1.33,
+   -1.19
+  ],
+  "bbox": [
+   -1.37,
+   -1.54,
+   -1.29,
+   -0.94
+  ],
+  "y": [
+   0.61,
+   0.89
+  ],
+  "support": 4,
+  "score": 0.53,
+  "id": "seat-1"
+ },
+ {
+  "label": "Table",
+  "cat": "dining",
+  "source": "m2f-ade",
+  "ade": "table",
+  "position": [
+   -2.19,
+   1.43
+  ],
+  "bbox": [
+   -2.44,
+   1.29,
+   -1.63,
+   1.63
+  ],
+  "y": [
+   0.52,
+   0.6
+  ],
+  "support": 9,
+  "score": 0.6,
+  "id": "table-1"
+ },
+ {
+  "label": "Table",
+  "cat": "dining",
+  "source": "m2f-ade",
+  "ade": "table",
+  "position": [
+   16.34,
+   -0.76
+  ],
+  "bbox": [
+   15.68,
+   -1.15,
+   16.69,
+   -0.43
+  ],
+  "y": [
+   0.5,
+   0.55
+  ],
+  "support": 8,
+  "score": 0.49,
+  "id": "table-2"
+ },
+ {
+  "label": "Table",
+  "cat": "dining",
+  "source": "m2f-ade",
+  "ade": "table",
+  "position": [
+   10.89,
+   2.31
+  ],
+  "bbox": [
+   10.38,
+   1.8,
+   11.34,
+   2.78
+  ],
+  "y": [
+   0.27,
+   0.5
+  ],
+  "support": 7,
+  "score": 0.63,
+  "id": "table-3"
+ },
+ {
+  "label": "Table",
+  "cat": "dining",
+  "source": "m2f-ade",
+  "ade": "table",
+  "position": [
+   10.98,
+   -2.45
+  ],
+  "bbox": [
+   10.43,
+   -2.73,
+   11.15,
+   -2.1
+  ],
+  "y": [
+   0.34,
+   0.46
+  ],
+  "support": 7,
+  "score": 0.54,
+  "id": "table-4"
+ },
+ {
+  "label": "Table",
+  "cat": "dining",
+  "source": "m2f-ade",
+  "ade": "table",
+  "position": [
+   16.52,
+   2.27
+  ],
+  "bbox": [
+   16.0,
+   1.76,
+   16.84,
+   2.8
+  ],
+  "y": [
+   0.42,
+   0.58
+  ],
+  "support": 6,
+  "score": 0.66,
+  "id": "table-5"
+ },
+ {
+  "label": "Table",
+  "cat": "dining",
+  "source": "m2f-ade",
+  "ade": "table",
+  "position": [
+   -0.31,
+   -2.73
+  ],
+  "bbox": [
+   -0.74,
+   -3.32,
+   -0.03,
+   -2.22
+  ],
+  "y": [
+   0.37,
+   0.46
+  ],
+  "support": 6,
+  "score": 0.61,
+  "id": "table-6"
+ },
+ {
+  "label": "Table",
+  "cat": "dining",
+  "source": "m2f-ade",
+  "ade": "table",
+  "position": [
+   5.32,
+   -2.59
+  ],
+  "bbox": [
+   4.71,
+   -3.16,
+   5.59,
+   -1.95
+  ],
+  "y": [
+   0.29,
+   0.35
+  ],
+  "support": 6,
+  "score": 0.53,
+  "id": "table-7"
+ }
+]

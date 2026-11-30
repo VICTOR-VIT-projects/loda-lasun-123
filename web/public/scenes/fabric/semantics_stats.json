@@ -1,0 +1,12 @@
+{
+ "seen2": 0.9238750250256145,
+ "ade_instances": 19,
+ "owl_instances": 7,
+ "by_label": {
+  "Cardboard Box": 1,
+  "Ladder": 1,
+  "Pallet Rack": 3,
+  "Sack": 2,
+  "Shelf": 19
+ }
+}

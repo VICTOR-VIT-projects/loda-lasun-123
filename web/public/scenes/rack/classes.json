@@ -1,0 +1,16 @@
+{
+ "unlabelled": 255,
+ "classes": [
+  {
+   "id": 24,
+   "name": "shelf",
+   "color": [
+    76,
+    72,
+    153
+   ],
+   "kind": "object",
+   "verts": 10029
+  }
+ ]
+}
