@@ -1,0 +1,214 @@
+{
+ "unlabelled": 255,
+ "classes": [
+  {
+   "id": 0,
+   "name": "wall",
+   "color": [
+    138,
+    150,
+    178
+   ],
+   "kind": "structure",
+   "verts": 140071
+  },
+  {
+   "id": 3,
+   "name": "floor",
+   "color": [
+    214,
+    160,
+    96
+   ],
+   "kind": "structure",
+   "verts": 62475
+  },
+  {
+   "id": 5,
+   "name": "ceiling",
+   "color": [
+    88,
+    98,
+    146
+   ],
+   "kind": "structure",
+   "verts": 12
+  },
+  {
+   "id": 7,
+   "name": "bed",
+   "color": [
+    79,
+    104,
+    129
+   ],
+   "kind": "object",
+   "verts": 1
+  },
+  {
+   "id": 8,
+   "name": "windowpane",
+   "color": [
+    70,
+    200,
+    230
+   ],
+   "kind": "structure",
+   "verts": 8003
+  },
+  {
+   "id": 12,
+   "name": "person",
+   "color": [
+    204,
+    178,
+    219
+   ],
+   "kind": "other",
+   "verts": 57108
+  },
+  {
+   "id": 14,
+   "name": "door",
+   "color": [
+    255,
+    140,
+    40
+   ],
+   "kind": "structure",
+   "verts": 2729
+  },
+  {
+   "id": 15,
+   "name": "table",
+   "color": [
+    95,
+    121,
+    195
+   ],
+   "kind": "object",
+   "verts": 6992
+  },
+  {
+   "id": 18,
+   "name": "curtain",
+   "color": [
+    183,
+    79,
+    215
+   ],
+   "kind": "object",
+   "verts": 22484
+  },
+  {
+   "id": 19,
+   "name": "chair",
+   "color": [
+    64,
+    79,
+    93
+   ],
+   "kind": "object",
+   "verts": 4797
+  },
+  {
+   "id": 31,
+   "name": "seat",
+   "color": [
+    191,
+    217,
+    200
+   ],
+   "kind": "object",
+   "verts": 313
+  },
+  {
+   "id": 33,
+   "name": "desk",
+   "color": [
+    114,
+    226,
+    177
+   ],
+   "kind": "object",
+   "verts": 279
+  },
+  {
+   "id": 41,
+   "name": "box",
+   "color": [
+    225,
+    147,
+    209
+   ],
+   "kind": "other",
+   "verts": 2239
+  },
+  {
+   "id": 67,
+   "name": "book",
+   "color": [
+    71,
+    166,
+    220
+   ],
+   "kind": "other",
+   "verts": 3
+  },
+  {
+   "id": 69,
+   "name": "bench",
+   "color": [
+    216,
+    167,
+    153
+   ],
+   "kind": "object",
+   "verts": 408
+  },
+  {
+   "id": 74,
+   "name": "computer",
+   "color": [
+    127,
+    195,
+    109
+   ],
+   "kind": "object",
+   "verts": 1
+  },
+  {
+   "id": 115,
+   "name": "bag",
+   "color": [
+    233,
+    162,
+    133
+   ],
+   "kind": "other",
+   "verts": 844
+  },
+  {
+   "id": 121,
+   "name": "step",
+   "color": [
+    74,
+    207,
+    168
+   ],
+   "kind": "other",
+   "verts": 515
+  },
+  {
+   "id": 130,
+   "name": "screen",
+   "color": [
+    60,
+    173,
+    80
+   ],
+   "kind": "object",
+   "verts": 5818
+  }
+ ]
+}

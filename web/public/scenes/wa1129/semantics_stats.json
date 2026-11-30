@@ -1,0 +1,15 @@
+{
+ "seen2": 0.9189448541611238,
+ "ade_instances": 65,
+ "owl_instances": 0,
+ "by_label": {
+  "Bench": 1,
+  "Chair": 46,
+  "Curtain": 6,
+  "Door": 1,
+  "Laptop": 2,
+  "Screen": 1,
+  "Seat": 1,
+  "Table": 7
+ }
+}

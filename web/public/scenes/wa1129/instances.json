@@ -1,0 +1,1497 @@
+[
+ {
+  "label": "Bench",
+  "cat": "seating",
+  "source": "m2f-ade",
+  "ade": "bench",
+  "position": [
+   -5.23,
+   -21.03
+  ],
+  "bbox": [
+   -6.15,
+   -21.12,
+   -4.53,
+   -20.93
+  ],
+  "y": [
+   -1.03,
+   -0.67
+  ],
+  "support": 4,
+  "score": 0.55,
+  "id": "bench-1"
+ },
+ {
+  "label": "Chair",
+  "cat": "seating",
+  "source": "m2f-coco",
+  "ade": null,
+  "position": [
+   -9.56,
+   -11.5
+  ],
+  "bbox": [
+   -10.16,
+   -11.79,
+   -8.63,
+   -11.34
+  ],
+  "y": [
+   -0.59,
+   0.03
+  ],
+  "support": 21,
+  "score": 0.74,
+  "id": "chair-1"
+ },
+ {
+  "label": "Chair",
+  "cat": "seating",
+  "source": "m2f-coco",
+  "ade": null,
+  "position": [
+   -15.93,
+   -19.07
+  ],
+  "bbox": [
+   -16.05,
+   -19.55,
+   -15.43,
+   -18.74
+  ],
+  "y": [
+   -1.03,
+   -0.51
+  ],
+  "support": 9,
+  "score": 0.8,
+  "id": "chair-10"
+ },
+ {
+  "label": "Chair",
+  "cat": "seating",
+  "source": "m2f-coco",
+  "ade": null,
+  "position": [
+   -6.88,
+   -13.93
+  ],
+  "bbox": [
+   -7.5,
+   -14.04,
+   -6.55,
+   -13.85
+  ],
+  "y": [
+   -0.7,
+   -0.35
+  ],
+  "support": 8,
+  "score": 0.76,
+  "id": "chair-11"
+ },
+ {
+  "label": "Chair",
+  "cat": "seating",
+  "source": "m2f-coco",
+  "ade": null,
+  "position": [
+   -4.98,
+   -15.68
+  ],
+  "bbox": [
+   -5.15,
+   -15.86,
+   -4.75,
+   -15.54
+  ],
+  "y": [
+   -1.03,
+   -0.48
+  ],
+  "support": 8,
+  "score": 0.83,
+  "id": "chair-12"
+ },
+ {
+  "label": "Chair",
+  "cat": "seating",
+  "source": "m2f-coco",
+  "ade": null,
+  "position": [
+   -13.11,
+   -18.86
+  ],
+  "bbox": [
+   -13.43,
+   -19.1,
+   -12.67,
+   -18.62
+  ],
+  "y": [
+   -1.03,
+   0.24
+  ],
+  "support": 8,
+  "score": 0.75,
+  "id": "chair-13"
+ },
+ {
+  "label": "Chair",
+  "cat": "seating",
+  "source": "m2f-coco",
+  "ade": null,
+  "position": [
+   -2.2,
+   -17.4
+  ],
+  "bbox": [
+   -2.87,
+   -17.61,
+   -1.44,
+   -17.28
+  ],
+  "y": [
+   -0.85,
+   -0.57
+  ],
+  "support": 8,
+  "score": 0.85,
+  "id": "chair-14"
+ },
+ {
+  "label": "Chair",
+  "cat": "seating",
+  "source": "m2f-coco",
+  "ade": null,
+  "position": [
+   -4.49,
+   -17.75
+  ],
+  "bbox": [
+   -4.97,
+   -17.85,
+   -3.94,
+   -17.69
+  ],
+  "y": [
+   -1.03,
+   -0.62
+  ],
+  "support": 8,
+  "score": 0.83,
+  "id": "chair-15"
+ },
+ {
+  "label": "Chair",
+  "cat": "seating",
+  "source": "m2f-coco",
+  "ade": null,
+  "position": [
+   -8.3,
+   -16.22
+  ],
+  "bbox": [
+   -8.92,
+   -16.44,
+   -7.87,
+   -16.07
+  ],
+  "y": [
+   -0.86,
+   -0.16
+  ],
+  "support": 8,
+  "score": 0.71,
+  "id": "chair-16"
+ },
+ {
+  "label": "Chair",
+  "cat": "seating",
+  "source": "m2f-coco",
+  "ade": null,
+  "position": [
+   -7.03,
+   -11.48
+  ],
+  "bbox": [
+   -7.64,
+   -11.68,
+   -6.63,
+   -11.14
+  ],
+  "y": [
+   -0.52,
+   -0.06
+  ],
+  "support": 7,
+  "score": 0.72,
+  "id": "chair-17"
+ },
+ {
+  "label": "Chair",
+  "cat": "seating",
+  "source": "m2f-coco",
+  "ade": null,
+  "position": [
+   -1.59,
+   -19.29
+  ],
+  "bbox": [
+   -3.14,
+   -19.54,
+   -0.58,
+   -19.09
+  ],
+  "y": [
+   -0.89,
+   -0.75
+  ],
+  "support": 7,
+  "score": 0.82,
+  "id": "chair-18"
+ },
+ {
+  "label": "Chair",
+  "cat": "seating",
+  "source": "m2f-coco",
+  "ade": null,
+  "position": [
+   -14.72,
+   -18.98
+  ],
+  "bbox": [
+   -15.34,
+   -19.36,
+   -14.11,
+   -18.55
+  ],
+  "y": [
+   -1.03,
+   -0.45
+  ],
+  "support": 7,
+  "score": 0.77,
+  "id": "chair-19"
+ },
+ {
+  "label": "Chair",
+  "cat": "seating",
+  "source": "m2f-coco",
+  "ade": null,
+  "position": [
+   -14.43,
+   -2.2
+  ],
+  "bbox": [
+   -15.14,
+   -2.68,
+   -13.51,
+   -1.93
+  ],
+  "y": [
+   -0.83,
+   0.76
+  ],
+  "support": 19,
+  "score": 0.82,
+  "id": "chair-2"
+ },
+ {
+  "label": "Chair",
+  "cat": "seating",
+  "source": "m2f-coco",
+  "ade": null,
+  "position": [
+   -11.29,
+   -17.29
+  ],
+  "bbox": [
+   -11.41,
+   -17.44,
+   -11.18,
+   -17.22
+  ],
+  "y": [
+   -0.32,
+   -0.02
+  ],
+  "support": 7,
+  "score": 0.66,
+  "id": "chair-20"
+ },
+ {
+  "label": "Chair",
+  "cat": "seating",
+  "source": "m2f-coco",
+  "ade": null,
+  "position": [
+   -4.08,
+   -19.63
+  ],
+  "bbox": [
+   -4.71,
+   -19.86,
+   -3.45,
+   -19.52
+  ],
+  "y": [
+   -1.03,
+   -0.8
+  ],
+  "support": 7,
+  "score": 0.83,
+  "id": "chair-21"
+ },
+ {
+  "label": "Chair",
+  "cat": "seating",
+  "source": "m2f-coco",
+  "ade": null,
+  "position": [
+   -9.72,
+   -12.25
+  ],
+  "bbox": [
+   -10.2,
+   -12.87,
+   -8.91,
+   -11.8
+  ],
+  "y": [
+   -0.35,
+   -0.06
+  ],
+  "support": 7,
+  "score": 0.73,
+  "id": "chair-22"
+ },
+ {
+  "label": "Chair",
+  "cat": "seating",
+  "source": "m2f-coco",
+  "ade": null,
+  "position": [
+   -7.64,
+   -16.1
+  ],
+  "bbox": [
+   -8.16,
+   -16.48,
+   -7.25,
+   -15.7
+  ],
+  "y": [
+   -0.8,
+   -0.26
+  ],
+  "support": 7,
+  "score": 0.65,
+  "id": "chair-23"
+ },
+ {
+  "label": "Chair",
+  "cat": "seating",
+  "source": "m2f-coco",
+  "ade": null,
+  "position": [
+   -7.78,
+   -11.59
+  ],
+  "bbox": [
+   -8.0,
+   -11.86,
+   -7.29,
+   -11.44
+  ],
+  "y": [
+   -0.1,
+   0.11
+  ],
+  "support": 6,
+  "score": 0.76,
+  "id": "chair-24"
+ },
+ {
+  "label": "Chair",
+  "cat": "seating",
+  "source": "m2f-coco",
+  "ade": null,
+  "position": [
+   -14.08,
+   -11.0
+  ],
+  "bbox": [
+   -14.59,
+   -11.56,
+   -13.75,
+   -10.61
+  ],
+  "y": [
+   -0.09,
+   0.17
+  ],
+  "support": 6,
+  "score": 0.68,
+  "id": "chair-25"
+ },
+ {
+  "label": "Chair",
+  "cat": "seating",
+  "source": "m2f-coco",
+  "ade": null,
+  "position": [
+   -14.13,
+   -21.02
+  ],
+  "bbox": [
+   -15.01,
+   -21.43,
+   -13.62,
+   -20.54
+  ],
+  "y": [
+   -1.03,
+   -1.67
+  ],
+  "support": 5,
+  "score": 0.94,
+  "id": "chair-26"
+ },
+ {
+  "label": "Chair",
+  "cat": "seating",
+  "source": "m2f-coco",
+  "ade": null,
+  "position": [
+   -5.19,
+   -8.78
+  ],
+  "bbox": [
+   -5.5,
+   -9.07,
+   -4.71,
+   -8.57
+  ],
+  "y": [
+   -0.18,
+   0.17
+  ],
+  "support": 5,
+  "score": 0.77,
+  "id": "chair-27"
+ },
+ {
+  "label": "Chair",
+  "cat": "seating",
+  "source": "m2f-coco",
+  "ade": null,
+  "position": [
+   -3.26,
+   -15.53
+  ],
+  "bbox": [
+   -3.69,
+   -15.6,
+   -2.83,
+   -15.43
+  ],
+  "y": [
+   -0.81,
+   -0.45
+  ],
+  "support": 5,
+  "score": 0.89,
+  "id": "chair-28"
+ },
+ {
+  "label": "Chair",
+  "cat": "seating",
+  "source": "m2f-coco",
+  "ade": null,
+  "position": [
+   -12.06,
+   -16.87
+  ],
+  "bbox": [
+   -12.34,
+   -17.12,
+   -11.69,
+   -16.61
+  ],
+  "y": [
+   -0.75,
+   0.25
+  ],
+  "support": 5,
+  "score": 0.67,
+  "id": "chair-29"
+ },
+ {
+  "label": "Chair",
+  "cat": "seating",
+  "source": "m2f-coco",
+  "ade": null,
+  "position": [
+   -11.68,
+   -11.63
+  ],
+  "bbox": [
+   -11.98,
+   -12.13,
+   -11.3,
+   -11.19
+  ],
+  "y": [
+   -1.03,
+   -0.0
+  ],
+  "support": 18,
+  "score": 0.78,
+  "id": "chair-3"
+ },
+ {
+  "label": "Chair",
+  "cat": "seating",
+  "source": "m2f-coco",
+  "ade": null,
+  "position": [
+   -12.31,
+   -11.87
+  ],
+  "bbox": [
+   -12.51,
+   -12.29,
+   -12.14,
+   -11.57
+  ],
+  "y": [
+   -1.03,
+   0.92
+  ],
+  "support": 5,
+  "score": 0.74,
+  "id": "chair-30"
+ },
+ {
+  "label": "Chair",
+  "cat": "seating",
+  "source": "m2f-coco",
+  "ade": null,
+  "position": [
+   -5.17,
+   -14.75
+  ],
+  "bbox": [
+   -5.28,
+   -15.26,
+   -5.05,
+   -14.33
+  ],
+  "y": [
+   -1.03,
+   -1.22
+  ],
+  "support": 5,
+  "score": 0.8,
+  "id": "chair-31"
+ },
+ {
+  "label": "Chair",
+  "cat": "seating",
+  "source": "m2f-coco",
+  "ade": null,
+  "position": [
+   -6.32,
+   -16.06
+  ],
+  "bbox": [
+   -6.83,
+   -16.34,
+   -5.96,
+   -15.42
+  ],
+  "y": [
+   -1.02,
+   -0.38
+  ],
+  "support": 5,
+  "score": 0.65,
+  "id": "chair-32"
+ },
+ {
+  "label": "Chair",
+  "cat": "seating",
+  "source": "m2f-coco",
+  "ade": null,
+  "position": [
+   -14.67,
+   -11.05
+  ],
+  "bbox": [
+   -15.54,
+   -11.31,
+   -14.13,
+   -10.91
+  ],
+  "y": [
+   -0.04,
+   0.09
+  ],
+  "support": 5,
+  "score": 0.66,
+  "id": "chair-33"
+ },
+ {
+  "label": "Chair",
+  "cat": "seating",
+  "source": "m2f-coco",
+  "ade": null,
+  "position": [
+   -11.8,
+   -9.18
+  ],
+  "bbox": [
+   -11.94,
+   -9.42,
+   -11.72,
+   -8.98
+  ],
+  "y": [
+   -1.03,
+   0.08
+  ],
+  "support": 5,
+  "score": 0.72,
+  "id": "chair-34"
+ },
+ {
+  "label": "Chair",
+  "cat": "seating",
+  "source": "m2f-coco",
+  "ade": null,
+  "position": [
+   -15.65,
+   -20.89
+  ],
+  "bbox": [
+   -15.84,
+   -21.41,
+   -15.31,
+   -20.55
+  ],
+  "y": [
+   -1.03,
+   -0.95
+  ],
+  "support": 4,
+  "score": 0.85,
+  "id": "chair-35"
+ },
+ {
+  "label": "Chair",
+  "cat": "seating",
+  "source": "m2f-coco",
+  "ade": null,
+  "position": [
+   -9.64,
+   -19.79
+  ],
+  "bbox": [
+   -9.91,
+   -19.95,
+   -9.41,
+   -19.54
+  ],
+  "y": [
+   -0.68,
+   -0.49
+  ],
+  "support": 4,
+  "score": 0.8,
+  "id": "chair-36"
+ },
+ {
+  "label": "Chair",
+  "cat": "seating",
+  "source": "m2f-coco",
+  "ade": null,
+  "position": [
+   -6.54,
+   -20.88
+  ],
+  "bbox": [
+   -7.26,
+   -21.24,
+   -5.92,
+   -20.73
+  ],
+  "y": [
+   -1.03,
+   -0.33
+  ],
+  "support": 4,
+  "score": 0.69,
+  "id": "chair-37"
+ },
+ {
+  "label": "Chair",
+  "cat": "seating",
+  "source": "m2f-coco",
+  "ade": null,
+  "position": [
+   -4.25,
+   -12.97
+  ],
+  "bbox": [
+   -4.49,
+   -13.5,
+   -3.86,
+   -12.61
+  ],
+  "y": [
+   -0.71,
+   -0.14
+  ],
+  "support": 4,
+  "score": 0.75,
+  "id": "chair-38"
+ },
+ {
+  "label": "Chair",
+  "cat": "seating",
+  "source": "m2f-coco",
+  "ade": null,
+  "position": [
+   -3.11,
+   -20.85
+  ],
+  "bbox": [
+   -3.65,
+   -20.93,
+   -2.09,
+   -20.76
+  ],
+  "y": [
+   -0.9,
+   -0.37
+  ],
+  "support": 4,
+  "score": 0.71,
+  "id": "chair-39"
+ },
+ {
+  "label": "Chair",
+  "cat": "seating",
+  "source": "m2f-coco",
+  "ade": null,
+  "position": [
+   -12.52,
+   -12.94
+  ],
+  "bbox": [
+   -13.2,
+   -13.29,
+   -11.82,
+   -12.66
+  ],
+  "y": [
+   -0.26,
+   0.2
+  ],
+  "support": 16,
+  "score": 0.73,
+  "id": "chair-4"
+ },
+ {
+  "label": "Chair",
+  "cat": "seating",
+  "source": "m2f-coco",
+  "ade": null,
+  "position": [
+   -12.45,
+   -16.48
+  ],
+  "bbox": [
+   -12.92,
+   -16.78,
+   -11.89,
+   -16.32
+  ],
+  "y": [
+   0.21,
+   0.36
+  ],
+  "support": 4,
+  "score": 0.68,
+  "id": "chair-40"
+ },
+ {
+  "label": "Chair",
+  "cat": "seating",
+  "source": "m2f-coco",
+  "ade": null,
+  "position": [
+   -4.47,
+   -20.97
+  ],
+  "bbox": [
+   -4.96,
+   -21.04,
+   -3.79,
+   -20.91
+  ],
+  "y": [
+   -1.03,
+   -0.42
+  ],
+  "support": 4,
+  "score": 0.63,
+  "id": "chair-41"
+ },
+ {
+  "label": "Chair",
+  "cat": "seating",
+  "source": "m2f-coco",
+  "ade": null,
+  "position": [
+   -7.57,
+   -18.17
+  ],
+  "bbox": [
+   -7.84,
+   -18.26,
+   -7.34,
+   -18.07
+  ],
+  "y": [
+   -0.62,
+   -0.32
+  ],
+  "support": 4,
+  "score": 0.71,
+  "id": "chair-42"
+ },
+ {
+  "label": "Chair",
+  "cat": "seating",
+  "source": "m2f-coco",
+  "ade": null,
+  "position": [
+   -8.29,
+   -10.99
+  ],
+  "bbox": [
+   -8.45,
+   -11.12,
+   -8.12,
+   -10.83
+  ],
+  "y": [
+   0.3,
+   0.65
+  ],
+  "support": 4,
+  "score": 0.75,
+  "id": "chair-43"
+ },
+ {
+  "label": "Chair",
+  "cat": "seating",
+  "source": "m2f-coco",
+  "ade": null,
+  "position": [
+   -2.66,
+   -13.28
+  ],
+  "bbox": [
+   -2.83,
+   -13.34,
+   -2.48,
+   -13.21
+  ],
+  "y": [
+   -0.57,
+   -0.22
+  ],
+  "support": 4,
+  "score": 0.79,
+  "id": "chair-44"
+ },
+ {
+  "label": "Chair",
+  "cat": "seating",
+  "source": "m2f-coco",
+  "ade": null,
+  "position": [
+   -11.8,
+   -12.52
+  ],
+  "bbox": [
+   -12.27,
+   -12.71,
+   -11.63,
+   -12.2
+  ],
+  "y": [
+   -0.89,
+   0.01
+  ],
+  "support": 4,
+  "score": 0.74,
+  "id": "chair-45"
+ },
+ {
+  "label": "Chair",
+  "cat": "seating",
+  "source": "m2f-coco",
+  "ade": null,
+  "position": [
+   -8.2,
+   -14.05
+  ],
+  "bbox": [
+   -8.84,
+   -14.31,
+   -7.69,
+   -13.82
+  ],
+  "y": [
+   -0.49,
+   0.09
+  ],
+  "support": 4,
+  "score": 0.62,
+  "id": "chair-46"
+ },
+ {
+  "label": "Chair",
+  "cat": "seating",
+  "source": "m2f-coco",
+  "ade": null,
+  "position": [
+   -5.29,
+   -21.03
+  ],
+  "bbox": [
+   -5.94,
+   -21.11,
+   -4.6,
+   -20.93
+  ],
+  "y": [
+   -1.03,
+   -0.67
+  ],
+  "support": 12,
+  "score": 0.72,
+  "id": "chair-5"
+ },
+ {
+  "label": "Chair",
+  "cat": "seating",
+  "source": "m2f-coco",
+  "ade": null,
+  "position": [
+   -4.78,
+   -13.48
+  ],
+  "bbox": [
+   -5.25,
+   -13.83,
+   -4.26,
+   -13.13
+  ],
+  "y": [
+   -1.03,
+   -0.28
+  ],
+  "support": 10,
+  "score": 0.77,
+  "id": "chair-6"
+ },
+ {
+  "label": "Chair",
+  "cat": "seating",
+  "source": "m2f-coco",
+  "ade": null,
+  "position": [
+   -9.65,
+   -13.83
+  ],
+  "bbox": [
+   -10.05,
+   -14.28,
+   -9.11,
+   -13.46
+  ],
+  "y": [
+   -0.57,
+   0.19
+  ],
+  "support": 10,
+  "score": 0.74,
+  "id": "chair-7"
+ },
+ {
+  "label": "Chair",
+  "cat": "seating",
+  "source": "m2f-coco",
+  "ade": null,
+  "position": [
+   -15.87,
+   -20.14
+  ],
+  "bbox": [
+   -15.98,
+   -20.71,
+   -15.43,
+   -19.5
+  ],
+  "y": [
+   -1.03,
+   -0.97
+  ],
+  "support": 9,
+  "score": 0.83,
+  "id": "chair-8"
+ },
+ {
+  "label": "Chair",
+  "cat": "seating",
+  "source": "m2f-coco",
+  "ade": null,
+  "position": [
+   -9.87,
+   -15.92
+  ],
+  "bbox": [
+   -10.12,
+   -16.23,
+   -9.43,
+   -15.45
+  ],
+  "y": [
+   -0.53,
+   0.06
+  ],
+  "support": 9,
+  "score": 0.7,
+  "id": "chair-9"
+ },
+ {
+  "label": "Curtain",
+  "cat": "decor",
+  "source": "m2f-ade",
+  "ade": "curtain",
+  "position": [
+   -15.65,
+   -3.24
+  ],
+  "bbox": [
+   -15.88,
+   -4.34,
+   -15.15,
+   -1.99
+  ],
+  "y": [
+   0.74,
+   3.91
+  ],
+  "support": 20,
+  "score": 0.81,
+  "id": "curtain-1"
+ },
+ {
+  "label": "Curtain",
+  "cat": "decor",
+  "source": "m2f-ade",
+  "ade": "curtain",
+  "position": [
+   -16.11,
+   -16.35
+  ],
+  "bbox": [
+   -16.23,
+   -17.73,
+   -15.7,
+   -14.53
+  ],
+  "y": [
+   0.4,
+   2.36
+  ],
+  "support": 13,
+  "score": 0.89,
+  "id": "curtain-2"
+ },
+ {
+  "label": "Curtain",
+  "cat": "decor",
+  "source": "m2f-ade",
+  "ade": "curtain",
+  "position": [
+   -15.88,
+   -4.72
+  ],
+  "bbox": [
+   -16.22,
+   -5.44,
+   -15.78,
+   -3.37
+  ],
+  "y": [
+   1.39,
+   4.12
+  ],
+  "support": 12,
+  "score": 0.85,
+  "id": "curtain-3"
+ },
+ {
+  "label": "Curtain",
+  "cat": "decor",
+  "source": "m2f-ade",
+  "ade": "curtain",
+  "position": [
+   -16.24,
+   -9.64
+  ],
+  "bbox": [
+   -16.32,
+   -11.16,
+   -15.83,
+   -8.32
+  ],
+  "y": [
+   0.88,
+   3.24
+  ],
+  "support": 9,
+  "score": 0.86,
+  "id": "curtain-4"
+ },
+ {
+  "label": "Curtain",
+  "cat": "decor",
+  "source": "m2f-ade",
+  "ade": "curtain",
+  "position": [
+   -2.49,
+   -0.6
+  ],
+  "bbox": [
+   -2.53,
+   -1.33,
+   -2.44,
+   -0.05
+  ],
+  "y": [
+   2.43,
+   2.85
+  ],
+  "support": 5,
+  "score": 0.91,
+  "id": "curtain-5"
+ },
+ {
+  "label": "Curtain",
+  "cat": "decor",
+  "source": "m2f-ade",
+  "ade": "curtain",
+  "position": [
+   -16.21,
+   -11.89
+  ],
+  "bbox": [
+   -16.27,
+   -13.02,
+   -15.95,
+   -10.66
+  ],
+  "y": [
+   0.58,
+   2.71
+  ],
+  "support": 5,
+  "score": 0.84,
+  "id": "curtain-6"
+ },
+ {
+  "label": "Door",
+  "cat": "access",
+  "source": "m2f-ade",
+  "ade": "door",
+  "position": [
+   -0.58,
+   -2.42
+  ],
+  "bbox": [
+   -0.63,
+   -2.98,
+   -0.55,
+   -1.7
+  ],
+  "y": [
+   -0.11,
+   3.57
+  ],
+  "support": 5,
+  "score": 0.87,
+  "id": "door-1"
+ },
+ {
+  "label": "Laptop",
+  "cat": "display",
+  "source": "m2f-coco",
+  "ade": null,
+  "position": [
+   -9.18,
+   -12.56
+  ],
+  "bbox": [
+   -9.38,
+   -12.98,
+   -8.94,
+   -12.13
+  ],
+  "y": [
+   -0.13,
+   -0.06
+  ],
+  "support": 6,
+  "score": 0.89,
+  "id": "laptop-1"
+ },
+ {
+  "label": "Laptop",
+  "cat": "display",
+  "source": "m2f-coco",
+  "ade": null,
+  "position": [
+   -5.82,
+   -6.67
+  ],
+  "bbox": [
+   -6.05,
+   -6.87,
+   -5.59,
+   -6.56
+  ],
+  "y": [
+   0.5,
+   0.66
+  ],
+  "support": 4,
+  "score": 0.98,
+  "id": "laptop-2"
+ },
+ {
+  "label": "Screen",
+  "cat": "display",
+  "source": "m2f-ade",
+  "ade": "screen",
+  "position": [
+   -9.08,
+   0.25
+  ],
+  "bbox": [
+   -11.56,
+   0.1,
+   -6.54,
+   0.48
+  ],
+  "y": [
+   1.71,
+   3.66
+  ],
+  "support": 10,
+  "score": 0.71,
+  "id": "screen-1"
+ },
+ {
+  "label": "Seat",
+  "cat": "seating",
+  "source": "m2f-ade",
+  "ade": "seat",
+  "position": [
+   -12.86,
+   -19.03
+  ],
+  "bbox": [
+   -13.22,
+   -19.2,
+   -12.45,
+   -18.85
+  ],
+  "y": [
+   -0.82,
+   -0.01
+  ],
+  "support": 5,
+  "score": 0.57,
+  "id": "seat-1"
+ },
+ {
+  "label": "Table",
+  "cat": "dining",
+  "source": "m2f-ade",
+  "ade": "table",
+  "position": [
+   -14.76,
+   -2.44
+  ],
+  "bbox": [
+   -15.61,
+   -3.28,
+   -13.65,
+   -1.72
+  ],
+  "y": [
+   -0.79,
+   0.89
+  ],
+  "support": 20,
+  "score": 0.63,
+  "id": "table-1"
+ },
+ {
+  "label": "Table",
+  "cat": "dining",
+  "source": "m2f-ade",
+  "ade": "table",
+  "position": [
+   -12.42,
+   -13.55
+  ],
+  "bbox": [
+   -13.59,
+   -14.86,
+   -11.72,
+   -13.03
+  ],
+  "y": [
+   -0.31,
+   -0.15
+  ],
+  "support": 9,
+  "score": 0.65,
+  "id": "table-2"
+ },
+ {
+  "label": "Table",
+  "cat": "dining",
+  "source": "m2f-ade",
+  "ade": "table",
+  "position": [
+   -15.63,
+   -19.51
+  ],
+  "bbox": [
+   -16.0,
+   -20.15,
+   -14.53,
+   -18.92
+  ],
+  "y": [
+   -1.03,
+   -0.76
+  ],
+  "support": 9,
+  "score": 0.65,
+  "id": "table-3"
+ },
+ {
+  "label": "Table",
+  "cat": "dining",
+  "source": "m2f-ade",
+  "ade": "table",
+  "position": [
+   -13.99,
+   -11.37
+  ],
+  "bbox": [
+   -14.81,
+   -12.75,
+   -13.13,
+   -10.84
+  ],
+  "y": [
+   -0.17,
+   0.11
+  ],
+  "support": 7,
+  "score": 0.57,
+  "id": "table-4"
+ },
+ {
+  "label": "Table",
+  "cat": "dining",
+  "source": "m2f-ade",
+  "ade": "table",
+  "position": [
+   -8.97,
+   -10.04
+  ],
+  "bbox": [
+   -9.47,
+   -10.99,
+   -8.27,
+   -9.76
+  ],
+  "y": [
+   -1.03,
+   -0.07
+  ],
+  "support": 6,
+  "score": 0.6,
+  "id": "table-5"
+ },
+ {
+  "label": "Table",
+  "cat": "dining",
+  "source": "m2f-ade",
+  "ade": "table",
+  "position": [
+   -9.45,
+   -12.14
+  ],
+  "bbox": [
+   -10.17,
+   -13.48,
+   -8.34,
+   -11.4
+  ],
+  "y": [
+   -0.57,
+   -0.0
+  ],
+  "support": 5,
+  "score": 0.63,
+  "id": "table-6"
+ },
+ {
+  "label": "Table",
+  "cat": "dining",
+  "source": "m2f-ade",
+  "ade": "table",
+  "position": [
+   -8.3,
+   -4.85
+  ],
+  "bbox": [
+   -9.67,
+   -5.84,
+   -6.31,
+   -3.74
+  ],
+  "y": [
+   -1.03,
+   -1.08
+  ],
+  "support": 4,
+  "score": 0.68,
+  "id": "table-7"
+ }
+]
