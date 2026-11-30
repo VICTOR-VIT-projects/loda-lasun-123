@@ -1,0 +1,11 @@
+{
+ "seen2": 0.9717845316831941,
+ "ade_instances": 4,
+ "owl_instances": 2,
+ "by_label": {
+  "Door": 3,
+  "Ladder": 1,
+  "Pillar": 1,
+  "Stairs": 1
+ }
+}

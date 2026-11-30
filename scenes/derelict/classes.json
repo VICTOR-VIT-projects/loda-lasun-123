@@ -1,0 +1,82 @@
+{
+ "unlabelled": 255,
+ "classes": [
+  {
+   "id": 1,
+   "name": "building",
+   "color": [
+    163,
+    152,
+    202
+   ],
+   "kind": "structure",
+   "verts": 145038
+  },
+  {
+   "id": 3,
+   "name": "floor",
+   "color": [
+    214,
+    160,
+    96
+   ],
+   "kind": "structure",
+   "verts": 64803
+  },
+  {
+   "id": 6,
+   "name": "road",
+   "color": [
+    135,
+    115,
+    66
+   ],
+   "kind": "other",
+   "verts": 3
+  },
+  {
+   "id": 11,
+   "name": "sidewalk",
+   "color": [
+    132,
+    143,
+    61
+   ],
+   "kind": "other",
+   "verts": 1092
+  },
+  {
+   "id": 14,
+   "name": "door",
+   "color": [
+    255,
+    140,
+    40
+   ],
+   "kind": "structure",
+   "verts": 77
+  },
+  {
+   "id": 53,
+   "name": "stairs",
+   "color": [
+    202,
+    105,
+    165
+   ],
+   "kind": "structure",
+   "verts": 4907
+  },
+  {
+   "id": 91,
+   "name": "dirt track",
+   "color": [
+    151,
+    76,
+    184
+   ],
+   "kind": "other",
+   "verts": 8603
+  }
+ ]
+}

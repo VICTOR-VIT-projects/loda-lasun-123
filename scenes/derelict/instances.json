@@ -1,0 +1,140 @@
+[
+ {
+  "label": "Door",
+  "cat": "access",
+  "source": "m2f-ade",
+  "ade": "door",
+  "position": [
+   -5.6,
+   -9.44
+  ],
+  "bbox": [
+   -5.83,
+   -9.46,
+   -5.3,
+   -9.18
+  ],
+  "y": [
+   0.38,
+   1.79
+  ],
+  "support": 26,
+  "score": 0.57,
+  "id": "door-1"
+ },
+ {
+  "label": "Door",
+  "cat": "access",
+  "source": "m2f-ade",
+  "ade": "door",
+  "position": [
+   -5.99,
+   -5.75
+  ],
+  "bbox": [
+   -6.13,
+   -5.8,
+   -5.83,
+   -5.7
+  ],
+  "y": [
+   0.31,
+   2.42
+  ],
+  "support": 22,
+  "score": 0.53,
+  "id": "door-2"
+ },
+ {
+  "label": "Door",
+  "cat": "access",
+  "source": "m2f-ade",
+  "ade": "door",
+  "position": [
+   -13.29,
+   -6.51
+  ],
+  "bbox": [
+   -13.32,
+   -6.56,
+   -13.2,
+   -6.47
+  ],
+  "y": [
+   0.78,
+   2.08
+  ],
+  "support": 15,
+  "score": 0.53,
+  "id": "door-3"
+ },
+ {
+  "label": "Ladder",
+  "cat": "decor",
+  "source": "owlv2",
+  "ade": null,
+  "position": [
+   -11.72,
+   -7.58
+  ],
+  "bbox": [
+   -12.07,
+   -7.93,
+   -11.61,
+   -7.35
+  ],
+  "y": [
+   0.1,
+   0.72
+  ],
+  "support": 55,
+  "score": 0.44,
+  "id": "ladder-1"
+ },
+ {
+  "label": "Pillar",
+  "cat": "decor",
+  "source": "owlv2",
+  "ade": null,
+  "position": [
+   -5.85,
+   -5.81
+  ],
+  "bbox": [
+   -6.18,
+   -6.2,
+   -5.76,
+   -5.71
+  ],
+  "y": [
+   0.31,
+   2.85
+  ],
+  "support": 94,
+  "score": 0.45,
+  "id": "pillar-1"
+ },
+ {
+  "label": "Stairs",
+  "cat": "access",
+  "source": "m2f-ade",
+  "ade": "stairs",
+  "position": [
+   -11.72,
+   -7.6
+  ],
+  "bbox": [
+   -12.02,
+   -8.0,
+   -11.61,
+   -7.37
+  ],
+  "y": [
+   0.22,
+   0.75
+  ],
+  "support": 89,
+  "score": 0.56,
+  "id": "stairs-1"
+ }
+]
