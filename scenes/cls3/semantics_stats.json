@@ -1,0 +1,20 @@
+{
+ "seen2": 0.9209147322454608,
+ "ade_instances": 15,
+ "owl_instances": 0,
+ "by_label": {
+  "Blinds": 1,
+  "Cabinet": 1,
+  "Chair": 3,
+  "Clock": 1,
+  "Desk": 1,
+  "Door": 1,
+  "Lamp": 1,
+  "Light": 1,
+  "Poster": 1,
+  "Rug": 1,
+  "Shelf": 1,
+  "Table": 1,
+  "Vase": 1
+ }
+}

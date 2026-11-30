@@ -1,0 +1,225 @@
+{
+ "unlabelled": 255,
+ "classes": [
+  {
+   "id": 0,
+   "name": "wall",
+   "color": [
+    138,
+    150,
+    178
+   ],
+   "kind": "structure",
+   "verts": 16159
+  },
+  {
+   "id": 3,
+   "name": "floor",
+   "color": [
+    214,
+    160,
+    96
+   ],
+   "kind": "structure",
+   "verts": 10691
+  },
+  {
+   "id": 5,
+   "name": "ceiling",
+   "color": [
+    88,
+    98,
+    146
+   ],
+   "kind": "structure",
+   "verts": 5455
+  },
+  {
+   "id": 8,
+   "name": "windowpane",
+   "color": [
+    70,
+    200,
+    230
+   ],
+   "kind": "structure",
+   "verts": 2655
+  },
+  {
+   "id": 10,
+   "name": "cabinet",
+   "color": [
+    64,
+    197,
+    147
+   ],
+   "kind": "object",
+   "verts": 83
+  },
+  {
+   "id": 14,
+   "name": "door",
+   "color": [
+    255,
+    140,
+    40
+   ],
+   "kind": "structure",
+   "verts": 528
+  },
+  {
+   "id": 15,
+   "name": "table",
+   "color": [
+    95,
+    121,
+    195
+   ],
+   "kind": "object",
+   "verts": 1328
+  },
+  {
+   "id": 19,
+   "name": "chair",
+   "color": [
+    64,
+    79,
+    93
+   ],
+   "kind": "object",
+   "verts": 2138
+  },
+  {
+   "id": 24,
+   "name": "shelf",
+   "color": [
+    76,
+    72,
+    153
+   ],
+   "kind": "object",
+   "verts": 209
+  },
+  {
+   "id": 28,
+   "name": "rug",
+   "color": [
+    203,
+    119,
+    95
+   ],
+   "kind": "object",
+   "verts": 119
+  },
+  {
+   "id": 33,
+   "name": "desk",
+   "color": [
+    114,
+    226,
+    177
+   ],
+   "kind": "object",
+   "verts": 448
+  },
+  {
+   "id": 36,
+   "name": "lamp",
+   "color": [
+    86,
+    124,
+    72
+   ],
+   "kind": "object",
+   "verts": 122
+  },
+  {
+   "id": 62,
+   "name": "bookcase",
+   "color": [
+    232,
+    114,
+    102
+   ],
+   "kind": "object",
+   "verts": 12
+  },
+  {
+   "id": 67,
+   "name": "book",
+   "color": [
+    71,
+    166,
+    220
+   ],
+   "kind": "other",
+   "verts": 4
+  },
+  {
+   "id": 82,
+   "name": "light",
+   "color": [
+    157,
+    210,
+    94
+   ],
+   "kind": "object",
+   "verts": 361
+  },
+  {
+   "id": 98,
+   "name": "bottle",
+   "color": [
+    93,
+    81,
+    126
+   ],
+   "kind": "other",
+   "verts": 8
+  },
+  {
+   "id": 100,
+   "name": "poster",
+   "color": [
+    96,
+    231,
+    113
+   ],
+   "kind": "object",
+   "verts": 34
+  },
+  {
+   "id": 138,
+   "name": "ashcan",
+   "color": [
+    216,
+    229,
+    95
+   ],
+   "kind": "other",
+   "verts": 3
+  },
+  {
+   "id": 139,
+   "name": "fan",
+   "color": [
+    145,
+    233,
+    148
+   ],
+   "kind": "other",
+   "verts": 85
+  },
+  {
+   "id": 148,
+   "name": "clock",
+   "color": [
+    127,
+    234,
+    88
+   ],
+   "kind": "object",
+   "verts": 6
+  }
+ ]
+}
