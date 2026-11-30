@@ -1,0 +1,13 @@
+import puppeteer from 'puppeteer-core';
+const browser = await puppeteer.launch({ executablePath: 'C:/Program Files/Google/Chrome/Application/chrome.exe', headless: 'new', args: ['--ignore-gpu-blocklist', '--enable-unsafe-swiftshader', '--no-sandbox'] });
+const page = await browser.newPage();
+await page.setViewport({ width: 1280, height: 720 });
+const errs = [];
+page.on('pageerror', (e) => errs.push('pageerror ' + e.message));
+page.on('response', (r) => { if (r.status() >= 400) errs.push(r.status() + ' ' + r.url()); });
+await page.goto('http://localhost:4180/', { waitUntil: 'load' });
+await page.waitForFunction('window.__meshReady === true', { timeout: 120000, polling: 300 });
+await new Promise((r) => setTimeout(r, 1500));
+await page.screenshot({ path: '../../data/work/dbg/prod1.png' });
+console.log('ready; problems:', JSON.stringify(errs));
+await browser.close();

@@ -1,0 +1,16 @@
+import puppeteer from 'puppeteer-core';
+const S = process.argv[2];
+const b = await puppeteer.launch({ executablePath: 'C:/Program Files/Google/Chrome/Application/chrome.exe', headless: 'new', args: ['--ignore-gpu-blocklist', '--enable-unsafe-swiftshader', '--no-sandbox'] });
+const p = await b.newPage(); await p.setViewport({ width: 1366, height: 768 });
+const errs = []; p.on('pageerror', (e) => errs.push('PAGE ' + e.message)); p.on('console', (m) => m.type() === 'error' && errs.push('CONSOLE ' + m.text()));
+await p.goto('http://localhost:5173/', { waitUntil: 'load' });
+await p.waitForFunction('window.__namma && window.__namma.ready', { timeout: 120000 });
+await p.screenshot({ path: `${S}/app_gate.jpg`, type: 'jpeg', quality: 88 });
+await p.click('#enter'); await new Promise(r => setTimeout(r, 800));
+await p.screenshot({ path: `${S}/app_enter.jpg`, type: 'jpeg', quality: 88 });
+console.log('search sofa ->', JSON.stringify(await p.evaluate(() => window.__namma.search('couch'))));
+await p.evaluate(() => window.__namma.goTo(0)); await new Promise(r => setTimeout(r, 600));
+console.log('route', JSON.stringify(await p.evaluate(() => window.__namma.route)));
+await p.screenshot({ path: `${S}/app_route.jpg`, type: 'jpeg', quality: 88 });
+console.log('errors', JSON.stringify(errs));
+await b.close();
