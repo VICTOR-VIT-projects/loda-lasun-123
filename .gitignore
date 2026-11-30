@@ -5,3 +5,9 @@ data/
 __pycache__/
 web/dist/
 footage/market.mp4
+footage/cands/14_*
+demos/wa1129_v2.mp4
+demos/wa1129_3view.mp4
+footage/cands/14_35226314.mp4
+scenes/wa1129/cloud_pos.bin
+web/public/scenes/wa1129/cloud_pos.bin
